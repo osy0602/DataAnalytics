@@ -1,0 +1,9 @@
+Order,Method,Items,Value ($),Delivery days,Rating,Late?
+O01,Standard,1,12,4,Fair,Yes
+O02,Express,2,23,1,Excellent,No
+O03,Standard,3,31,3,Good,No
+O04,Express,4,38,2,Good,No
+O05,Standard,2,,5,Poor,Yes
+O06,Express,1,15,2,Good,No
+O07,Standard,4,42,4,Fair,Yes
+O08,Express,3,29,1,Excellent,No
